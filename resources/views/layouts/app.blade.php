@@ -12,6 +12,8 @@ $isAdmin = auth()->check() && auth()->user()->role === 'admin';
 
     <title>{{ config('app.name', 'LMS PKL') }}</title>
 
+    @laravelPWA
+
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700&display=swap" rel="stylesheet" />
 
